@@ -1,0 +1,65 @@
+# ---------------------------
+# Python
+# ---------------------------
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+
+# Virtual Environments
+venv/
+.env/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ---------------------------
+# Machine Learning / Data
+# ---------------------------
+data/*.npy
+data/*.npz
+data/*.csv
+data/*.pkl
+data/*.pth
+data/*.pt
+data/*.joblib
+data/*.pickle
+
+# MNIST or any downloaded dataset
+data/MNIST/
+data/mnist/
+datasets/
+downloads/
+
+# Checkpoints
+checkpoints/
+models/
+*.ckpt
+
+# ---------------------------
+# IDE / Editor
+# ---------------------------
+.vscode/
+.idea/
+
+# ---------------------------
+# Build / Packaging
+# ---------------------------
+dist/
+build/
+*.egg-info/
+
+# ---------------------------
+# Cache
+# ---------------------------
+*.cache
+.cache/
